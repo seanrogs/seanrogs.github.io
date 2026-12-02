@@ -1,14 +1,14 @@
 # seanr.org
 
-Sean Rogers's personal site: apps, a timeline of posts and the Sean Rogers Apps privacy policy. Built with Jekyll and served by GitHub Pages from `main`.
+Sean Rogers's personal site: apps, a history of posts and the Sean Rogers Apps privacy policy. Built with Jekyll and served by GitHub Pages from `main`.
 
 ## Editing
 
 | What | Where |
 | --- | --- |
-| Timeline posts | `_posts/YYYY-MM-DD-short-name.md` |
+| History posts | `_posts/YYYY-MM-DD-short-name.md` |
 | Apps on the home page and Apps page | `_data/apps.yml` |
-| Pages | `index.html`, `apps.html`, `timeline.html`, `privacy.md` |
+| Pages | `index.html`, `apps.html`, `history.html`, `privacy.md` |
 | Email and Quartermaster links | `_config.yml` |
 | Look and feel | `assets/css/site.css`, `_layouts/` |
 
@@ -22,7 +22,7 @@ Keep `/privacy` at that address: quartermaster.app/privacy redirects there, and 
    ```markdown
    ---
    title: "My new app"
-   lede: One line that sums it up, shown under the title and on the Timeline.
+   lede: One line that sums it up, shown under the title and on the History page.
    tags: [iOS Apps]
    ---
    The first paragraph.

@@ -4,7 +4,7 @@ layout: default
 <article class="wrap page post">
   <div class="prose">
     <header class="page-head">
-      <p class="eyebrow"><a href="{{ '/timeline' | relative_url }}">Timeline</a> · <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%-d %B %Y' }}</time></p>
+      <p class="eyebrow"><a href="{{ '/history' | relative_url }}">History</a> · <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%-d %B %Y' }}</time></p>
       <h1>{{ page.title }}</h1>
       {% if page.lede %}<p class="lede">{{ page.lede }}</p>{% endif %}
       {% if page.status %}<p class="status">{{ page.status | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>{% endif %}
