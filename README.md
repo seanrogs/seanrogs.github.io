@@ -61,6 +61,6 @@ Do this only when ready to switch. Email for seanr.org goes through Fastmail, so
 
 1. At the domain registrar, change the apex `seanr.org` A record from Tumblr's `66.6.44.4` to GitHub's four addresses: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`.
 2. Change `www` to a CNAME pointing to `seanrogs.github.io`.
-3. Leave `blog.seanr.org` pointing to Tumblr.
+3. Delete the `blog` and `presentura` records, which pointed to Tumblr. blog.seanr.org is retired.
 4. In this repo's **Settings › Pages**, set the custom domain to `seanr.org`, then turn on **Enforce HTTPS** once the certificate is ready.
-5. In Tumblr, remove the custom domain from the seanr.org blog, so Tumblr stops claiming it.
+5. In Tumblr, remove the custom domains from the seanr.org and Seanification blogs, so Tumblr stops claiming them.
