@@ -1,4 +1,14 @@
-/* seanr.org — cobalt and navy, with a sky-blue spark. Futura for display, the system font for reading. */
+/* seanr.org — cobalt and navy, with a sky-blue spark. Outfit for display, the system font for reading. */
+
+/* Outfit, a variable font (all weights), hosted here. Licence: assets/fonts/Outfit-OFL.txt */
+@font-face {
+  font-family: "Outfit";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("../fonts/outfit-latin.woff2") format("woff2");
+}
+
 :root {
   --accent: #1f4fd6;
   --accent-strong: #163ba6;
@@ -16,8 +26,8 @@
   --max: 1120px;
   --prose: 720px;
   --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  /* Futura ships with iOS and macOS; others fall back to similar geometric fonts. */
-  --font-display: Futura, "Futura PT", "Century Gothic", "Avenir Next", var(--font);
+  /* Outfit for headings; Futura if it ever fails to load. */
+  --font-display: "Outfit", Futura, "Century Gothic", "Avenir Next", var(--font);
   color-scheme: light;
 }
 

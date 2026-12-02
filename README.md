@@ -10,7 +10,7 @@ Sean Rogers's personal site: apps, a history of posts and the Sean Rogers Apps p
 | Apps on the home page and Apps page | `_data/apps.yml` |
 | Pages | `index.html`, `apps.html`, `history.html`, `privacy.md` |
 | Email and Quartermaster links | `_config.yml` |
-| Look and feel | `assets/css/site.css`, `_layouts/` |
+| Look and feel | `assets/css/site.css`, `_layouts/`. Headings use Outfit, hosted in `assets/fonts/` (SIL Open Font License). |
 
 Keep `/privacy` at that address: quartermaster.app/privacy redirects there, and App Store listings may link to it.
 
