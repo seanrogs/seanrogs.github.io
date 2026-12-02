@@ -184,6 +184,7 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 500; line-height
 .prose img.phone { max-width: 220px; }
 @media (min-width: 700px) { .prose img.right { float: right; margin: 6px 0 20px 32px; } }
 .prose .button { margin-top: 8px; }
+.prose .app-store-badge img { margin: 28px 0 0; }
 .tags { clear: both; display: flex; flex-wrap: wrap; gap: 8px; margin: 40px 0 0; }
 .tags span { font-family: var(--font-display); font-size: 13px; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 3px 11px; }
 .post-nav { display: flex; justify-content: space-between; gap: 16px; border-top: 1px solid var(--line); margin-top: 48px; padding-top: 24px; }

@@ -1,15 +1,16 @@
 ---
 layout: default
-title: Posts
-permalink: /posts
+title: Timeline
+permalink: /timeline
 redirect_from:
+  - /posts
   - /archive
   - /page/2
 ---
 <div class="wrap page">
   <header class="page-head prose">
-    <h1>Posts</h1>
-    <p class="lede">Apps, design work and the occasional announcement.</p>
+    <h1>Timeline</h1>
+    <p class="lede">Apps and design work, from the first App Store to today.</p>
   </header>
   <div class="prose">
   {% assign by_year = site.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
