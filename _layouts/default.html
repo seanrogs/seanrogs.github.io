@@ -24,7 +24,6 @@
       <nav class="site-nav" aria-label="Main">
         {% assign path = page.url %}
         <a href="{{ '/apps' | relative_url }}" {% if path contains '/apps' %}aria-current="page"{% endif %}>Apps</a>
-        <a href="{{ '/writing' | relative_url }}" {% if path contains '/writing' %}aria-current="page"{% endif %}>Writing</a>
         <a href="{{ '/posts' | relative_url }}" {% if path contains '/posts' or page.layout == 'post' %}aria-current="page"{% endif %}>Posts</a>
         <a class="nav-cta" href="mailto:{{ site.email }}">Say hello</a>
       </nav>
@@ -40,9 +39,7 @@
       <nav aria-label="Footer">
         <a href="{{ '/' | relative_url }}">Home</a>
         <a href="{{ '/apps' | relative_url }}">Apps</a>
-        <a href="{{ '/writing' | relative_url }}">Writing</a>
         <a href="{{ '/posts' | relative_url }}">Posts</a>
-        <a href="{{ site.blog_url }}">Blog</a>
         <a href="{{ site.quartermaster_url }}">Quartermaster</a>
         <a href="{{ '/privacy' | relative_url }}">Privacy</a>
         <a href="mailto:{{ site.email }}">{{ site.email }}</a>

@@ -1,8 +1,6 @@
 # seanr.org
 
-Sean Rogers's personal site: apps, writing, posts and the Sean Rogers Apps privacy policy. Built with Jekyll and served by GitHub Pages from `main`.
-
-The blog, [Seanification](https://blog.seanr.org), stays on Tumblr.
+Sean Rogers's personal site: apps, posts and the Sean Rogers Apps privacy policy. Built with Jekyll and served by GitHub Pages from `main`.
 
 ## Editing
 
@@ -10,8 +8,8 @@ The blog, [Seanification](https://blog.seanr.org), stays on Tumblr.
 | --- | --- |
 | Posts | `_posts/YYYY-MM-DD-short-name.md` |
 | Apps on the home page and Apps page | `_data/apps.yml` |
-| Pages | `apps.html`, `writing.md`, `posts.html`, `privacy.md` |
-| Email, blog and Quartermaster links | `_config.yml` |
+| Pages | `index.html`, `apps.html`, `posts.html`, `privacy.md` |
+| Email and Quartermaster links | `_config.yml` |
 | Look and feel | `assets/css/site.css`, `_layouts/` |
 
 Keep `/privacy` at that address: quartermaster.app/privacy redirects there, and App Store listings may link to it.

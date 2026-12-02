@@ -3,6 +3,12 @@ layout: default
 title: Sean Rogers
 description: Sean Rogers is a software developer, interaction designer and technical writer in Brisbane, and the maker of Quartermaster.
 body_class: home
+# The old Writing page and blog.seanr.org post are gone; their addresses come here.
+redirect_from:
+  - /writing
+  - /tagged/writing
+  - /post/37150172748
+  - /post/37150172748/blogseanrorg
 ---
 <section class="hero">
   <div class="wrap hero-inner">
@@ -39,46 +45,6 @@ body_class: home
       <div class="feature-shot" aria-hidden="true">
         <img src="{{ qm.image | relative_url }}" alt="" width="640" height="1391" loading="lazy">
       </div>
-    </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="wrap">
-    <p class="section-label">Past apps</p>
-    <h2 class="section-title">Retired, but fondly remembered</h2>
-    <div class="app-grid">
-      {% for app in site.data.apps.past %}
-      <a class="app-card{% if app.wide %} wide{% endif %}" href="{{ app.post | relative_url }}">
-        <span class="app-shot"><img src="{{ app.image | relative_url }}" alt="" loading="lazy"></span>
-        <span class="app-meta">
-          <span class="years">{{ app.years }}</span>
-          <strong>{{ app.name }}</strong>
-          <span class="summary">{{ app.summary }}</span>
-        </span>
-      </a>
-      {% endfor %}
-    </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="wrap two-up">
-    <div class="panel">
-      <p class="section-label">Writing</p>
-      <h2>Words are part of the design</h2>
-      <p>I’m a qualified professional writer and editor, with experience in technical writing, corporate editing and creative writing. Over the years I’ve written opinion pieces on usability, design and pop culture.</p>
-      <p><a class="more" href="{{ '/writing' | relative_url }}">Read some of my writing</a></p>
-    </div>
-    <div class="panel">
-      <p class="section-label">Posts</p>
-      <h2>From the archive</h2>
-      <ul class="post-list compact">
-        {% for post in site.posts limit:4 %}
-        <li><a href="{{ post.url | relative_url }}"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%Y' }}</time> {{ post.title }}</a></li>
-        {% endfor %}
-      </ul>
-      <p><a class="more" href="{{ '/posts' | relative_url }}">All posts</a></p>
     </div>
   </div>
 </section>

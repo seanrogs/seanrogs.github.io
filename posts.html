@@ -9,7 +9,7 @@ redirect_from:
 <div class="wrap page">
   <header class="page-head prose">
     <h1>Posts</h1>
-    <p class="lede">Apps, design work and the occasional announcement. For opinion pieces, visit <a href="{{ site.blog_url }}">Seanification</a>.</p>
+    <p class="lede">Apps, design work and the occasional announcement.</p>
   </header>
   <div class="prose">
   {% assign by_year = site.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
