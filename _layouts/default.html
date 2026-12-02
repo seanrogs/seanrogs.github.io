@@ -8,7 +8,7 @@
   <meta name="theme-color" content="#080e1c" media="(prefers-color-scheme: dark)">
   {% seo title=false %}
   <title>{% if page.title and page.url != "/" %}{{ page.title }} · {% endif %}{{ site.title }}</title>
-  <link rel="icon" href="{{ '/assets/img/icon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="icon" href="{{ '/assets/img/favicon.png' | relative_url }}" type="image/png">
   <link rel="apple-touch-icon" href="{{ '/assets/img/apple-touch-icon.png' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
   {% feed_meta %}
@@ -18,7 +18,7 @@
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="{{ '/' | relative_url }}" aria-label="Sean Rogers, home">
-        <span class="mark" aria-hidden="true">SR</span>
+        <img class="mark" src="{{ '/assets/img/avatar.png' | relative_url }}" alt="" width="32" height="32">
         <span>Sean Rogers</span>
       </a>
       <nav class="site-nav" aria-label="Main">
