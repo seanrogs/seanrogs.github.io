@@ -14,7 +14,7 @@ lede: A tablet application that replaced paper-form driving assessments.
   <figcaption>Scoring a driving assessment in VigilAssessment</figcaption>
 </figure>
 
-*VigilAssessment* is a tablet application that replaces paper-form driving assessments.
+*VigilAssessment* was a tablet application that replaced paper-form driving assessments.
 
 I performed all interaction design, software design, and software development for the product while working at [Vigil Systems](https://web.archive.org/web/20140309171732/http://www.vigilsystems.com/).
 
