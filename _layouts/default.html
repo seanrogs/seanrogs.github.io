@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="{{ site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#0b1f4b" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#080e1c" media="(prefers-color-scheme: dark)">
+  {% seo title=false %}
+  <title>{% if page.title and page.url != "/" %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <link rel="icon" href="{{ '/assets/img/icon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="{{ '/assets/img/apple-touch-icon.png' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+  {% feed_meta %}
+</head>
+<body class="{{ page.body_class }}">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="{{ '/' | relative_url }}" aria-label="Sean Rogers, home">
+        <span class="mark" aria-hidden="true">SR</span>
+        <span>Sean Rogers</span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        {% assign path = page.url %}
+        <a href="{{ '/apps' | relative_url }}" {% if path contains '/apps' %}aria-current="page"{% endif %}>Apps</a>
+        <a href="{{ '/writing' | relative_url }}" {% if path contains '/writing' %}aria-current="page"{% endif %}>Writing</a>
+        <a href="{{ '/posts' | relative_url }}" {% if path contains '/posts' or page.layout == 'post' %}aria-current="page"{% endif %}>Posts</a>
+        <a class="nav-cta" href="mailto:{{ site.email }}">Say hello</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    {{ content }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <nav aria-label="Footer">
+        <a href="{{ '/' | relative_url }}">Home</a>
+        <a href="{{ '/apps' | relative_url }}">Apps</a>
+        <a href="{{ '/writing' | relative_url }}">Writing</a>
+        <a href="{{ '/posts' | relative_url }}">Posts</a>
+        <a href="{{ site.blog_url }}">Blog</a>
+        <a href="{{ site.quartermaster_url }}">Quartermaster</a>
+        <a href="{{ '/privacy' | relative_url }}">Privacy</a>
+        <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+      </nav>
+      <p>© Sean Rogers 2008–{{ site.time | date: '%Y' }}. Made in Brisbane.</p>
+    </div>
+  </footer>
+</body>
+</html>

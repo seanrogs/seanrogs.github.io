@@ -1,0 +1,25 @@
+---
+layout: default
+title: Posts
+permalink: /posts
+redirect_from:
+  - /archive
+  - /page/2
+---
+<div class="wrap page">
+  <header class="page-head prose">
+    <h1>Posts</h1>
+    <p class="lede">Apps, design work and the occasional announcement. For opinion pieces, visit <a href="{{ site.blog_url }}">Seanification</a>.</p>
+  </header>
+  <div class="prose">
+  {% assign by_year = site.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
+  {% for year in by_year %}
+    <h2 class="year">{{ year.name }}</h2>
+    <ul class="post-list">
+      {% for post in year.items %}
+      <li><a href="{{ post.url | relative_url }}"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%-d %b' }}</time> <span><strong>{{ post.title }}</strong>{% if post.lede %}<span class="excerpt">{{ post.lede }}</span>{% endif %}</span></a></li>
+      {% endfor %}
+    </ul>
+  {% endfor %}
+  </div>
+</div>

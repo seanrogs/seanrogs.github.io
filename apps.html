@@ -1,0 +1,67 @@
+---
+layout: default
+title: Apps
+permalink: /apps
+description: iPhone and iPad apps designed and built by Sean Rogers, including Quartermaster.
+redirect_from:
+  - /ios-apps
+  - /tagged/iOS Apps
+  - /tagged/iOS+Apps
+  - /tagged/ios apps
+  - /tagged/ios+apps
+  - /tagged/Quartermaster
+  - /tagged/Presentura
+  - /tagged/Adjutant
+  - /tagged/Robot Fight!
+  - /tagged/Pirateometer
+  - /tagged/portfolio
+---
+<div class="wrap page">
+  <header class="page-head prose">
+    <h1>Apps</h1>
+    <p class="lede">I’ve personally designed and built apps for iPhone and iPad since the very first App Store, from code to graphics to the words on screen.</p>
+  </header>
+
+  {% for app in site.data.apps.current %}
+  <div class="feature-app">
+    <div class="feature-copy">
+      <div class="feature-title">
+        <img class="app-icon" src="{{ app.icon | relative_url }}" alt="" width="72" height="72">
+        <div>
+          <h2>{{ app.name }}</h2>
+          <p class="years">{{ app.years }}</p>
+        </div>
+      </div>
+      <p>{{ app.summary }}</p>
+      <div class="feature-actions">
+        <a class="button" href="{{ app.url }}">Visit quartermaster.app</a>
+        {% include app-store-badge.html %}
+      </div>
+      <p><a class="more" href="{{ app.post | relative_url }}">Read about Quartermaster 5</a> · <a class="more" href="{{ '/post/10232234578/quartermaster' | relative_url }}">and the original from 2011</a></p>
+    </div>
+    <div class="feature-shot" aria-hidden="true">
+      <img src="{{ app.image | relative_url }}" alt="" width="640" height="1391" loading="lazy">
+    </div>
+  </div>
+  {% endfor %}
+
+  <h2 class="section-title spaced">Past apps</h2>
+  <p class="sub">These have retired from the App Store, but their stories live on.</p>
+  <div class="app-grid">
+    {% for app in site.data.apps.past %}
+    <a class="app-card{% if app.wide %} wide{% endif %}" href="{{ app.post | relative_url }}">
+      <span class="app-shot"><img src="{{ app.image | relative_url }}" alt="" loading="lazy"></span>
+      <span class="app-meta">
+        <span class="years">{{ app.years }}</span>
+        <strong>{{ app.name }}</strong>
+        <span class="summary">{{ app.summary }}</span>
+      </span>
+    </a>
+    {% endfor %}
+  </div>
+
+  <h2 class="section-title spaced">Design work</h2>
+  <ul class="post-list">
+    <li><a href="{{ '/post/11388174341/itunes-user-experience-redesign' | relative_url }}"><time>2008</time> iTunes user-experience redesign</a></li>
+  </ul>
+</div>

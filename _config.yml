@@ -1,0 +1,44 @@
+title: Sean Rogers
+tagline: Software developer, interaction designer and technical writer
+description: >-
+  Sean Rogers is a passionate and opinionated software developer, interaction designer and technical writer,
+  and the maker of Quartermaster, the army list manager for tabletop miniature games.
+url: https://seanr.org
+# GitHub user site: served at the root, so no baseurl.
+baseurl: ""
+timezone: Australia/Brisbane
+lang: en-AU
+author: Sean Rogers
+
+email: seanr@seanr.org
+blog_url: https://blog.seanr.org
+quartermaster_url: https://quartermaster.app
+quartermaster_app_store_url: https://apps.apple.com/app/quartermaster/id879731050
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  auto_ids: true
+  hard_wrap: false
+
+plugins:
+  - jekyll-redirect-from
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+feed:
+  path: feed.xml
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

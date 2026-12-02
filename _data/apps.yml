@@ -1,0 +1,33 @@
+# The apps on the home page and Apps page, newest first.
+# post: the post that tells the app's story. image: in assets/posts or assets/img.
+current:
+  - name: Quartermaster
+    years: 2011–today
+    summary: The army list manager for tabletop miniature games that knows how to play nice. Draft armies for Warhammer, Horus Heresy, Necromunda and many more, with game systems made by the community.
+    icon: /assets/img/quartermaster-icon.png
+    image: /assets/img/quartermaster-draft.jpg
+    url: https://quartermaster.app
+    post: /post/149976532257/quartermaster-5
+
+past:
+  - name: Presentura
+    years: 2013
+    summary: The bold yet elegant bedside clock that helps you sleep, set in crisp Futura.
+    image: /assets/posts/presentura.png
+    post: /post/71464029258/presentura
+    wide: true
+  - name: Adjutant
+    years: 2013
+    summary: A gaming aide for tracking turns, objectives and victory points as you play.
+    image: /assets/posts/adjutant.png
+    post: /post/53902897976/adjutant
+  - name: Robot Fight!
+    years: 2009
+    summary: Two robots enter… one robot leaves. A two-player punching game on one iPhone.
+    image: /assets/posts/robot-fight.png
+    post: /post/6342424934/robot-fight
+  - name: Pirateometer
+    years: 2009
+    summary: A magic pirate compass that points to the thing you want most in this world.
+    image: /assets/posts/pirateometer.png
+    post: /post/2616788213/pirateometer
