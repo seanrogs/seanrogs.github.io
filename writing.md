@@ -6,7 +6,7 @@ lede: I’m a qualified professional writer and editor, with experience in techn
 redirect_from:
   - /tagged/writing
 ---
-Good writing is part of good design. The words on a button, in an error message or in a user guide shape how an app feels as much as its pixels do. I write the interface text, help and release notes for my own apps, including the [Quartermaster User Guide](https://quartermaster.app/userguide).
+Good writing is part of good design. The words on a button, in an error message or in a user guide shape how an app feels as much as its pixels do. I write the interface text, help and release notes for my own apps, including the [Quartermaster User Guide](https://quartermaster.app/user-guide).
 
 ## Seanification
 
